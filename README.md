@@ -3,6 +3,7 @@
 
 项目地址（Website）
 https://aaa0iie.github.io/zhuxue/
+
 项目标签（Topics）
 threejs webgl javascript html5-game skiing snowboarding 3d-game browser-game gemini ai-generated vibe-coding
 
@@ -21,6 +22,7 @@ threejs webgl javascript html5-game skiing snowboarding 3d-game browser-game gem
 - 🧥 装备商城 — 自定义滑雪服、雪裤及雪板，支持3D试穿。
 - 🏆 成长系统 — 奖杯收集、赛事挑战、赛道解锁及雪场图鉴。
 - 🌅 多样化场景 — 日照金山、极光夜滑、城市烟花等视觉体验。
+
 🎮 操作指南
 按键	功能
 W / ↑	加速
