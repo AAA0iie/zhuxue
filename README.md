@@ -4,9 +4,6 @@
 项目地址（Website）
 https://aaa0iie.github.io/zhuxue/
 
-项目标签（Topics）
-threejs webgl javascript html5-game skiing snowboarding 3d-game browser-game gemini ai-generated vibe-coding
-
 🎿 逐雪 · 巅峰联赛 | Frostline
 一个完全通过 AI 辅助创作的 3D 滑雪世界。
 《逐雪》是一款运行在浏览器中的沉浸式 3D 滑雪游戏。通过 Gemini + 6.3 Astra 完成游戏开发，探索 AI 在游戏设计、三维场景构建、交互体验及独立开发领域的可能性。
